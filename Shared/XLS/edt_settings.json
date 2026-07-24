@@ -1,0 +1,2264 @@
+{
+  "MaxColumn": 256,
+  "MaxRow": 65565,
+  "ArraySeparator": ";",
+  "CodeGenerator": "Unity",
+  "FieldSettings": {
+    "Character.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.CharacterClass": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.ClassGrade": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.Desc": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.Path": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.SkinID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.Radius": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.BaseStatID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.SkillSetID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "ItemInfo.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "ItemInfo.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "ItemInfo.Desc": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "ItemInfo.IconPath": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "ItemInfo.MainCategory": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "ItemInfo.SubCategory": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "ItemInfo.Rarity": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "ItemInfo.MaxStack": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "StageInfo.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "StageInfo.StageNum": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "StageInfo.StageStep": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "StageInfo.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "StageInfo.Desc": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "StageInfo.MapPrefab": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "StageInfo.BGM": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "StageInfo.NormalMonsterIDs": {
+      "IsArray": true,
+      "IsAllowEmpty": true
+    },
+    "StageInfo.EliteMonsterIDs": {
+      "IsArray": true,
+      "IsAllowEmpty": true
+    },
+    "StageInfo.BossMonsterID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "StageInfo.ReqKillCount": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "StageInfo.StepStatMultiplier": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "StageInfo.ClearRewardID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DungeonList.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DungeonList.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DungeonList.Desc": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DungeonList.DungeonType": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DungeonList.TicketItemID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DungeonList.TicketCost": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DungeonList.UnlockCondition": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DungeonList.MapPrefab": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DungeonStage.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DungeonStage.DungeonListID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DungeonStage.Step": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DungeonStage.LimitTime": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DungeonStage.NormalMonsterIDs": {
+      "IsArray": true,
+      "IsAllowEmpty": true
+    },
+    "DungeonStage.EliteMonsterIDs": {
+      "IsArray": true,
+      "IsAllowEmpty": true
+    },
+    "DungeonStage.BossMonsterID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DungeonStage.SpawnCount": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DungeonStage.StatMultiplier": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DungeonStage.RewardID": {
+      "IsArray": true,
+      "IsAllowEmpty": true
+    },
+    "Monster.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Monster.MonsterType": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Monster.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Monster.Desc": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Monster.Path": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Monster.SkinID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Monster.Radius": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Monster.BaseStatID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Monster.SkillSetID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Monster.DropID": {
+      "IsArray": true,
+      "IsAllowEmpty": true
+    },
+    "Reward.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Reward.ItemID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Reward.Probability": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Reward.MinCount": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Reward.MaxCount": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillEffect.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillEffect.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillEffect.ApplyTarget": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillEffect.ApplyDist": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillEffect.EffectType": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillEffect.EffectParam_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillEffect.EffectParam_2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillEffect.EffectParam_3": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillEffect.EffectParam_4": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillEffect.EffectParam_5": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillEffect.EffectParam_6": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillEffect.EffectParam_7": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillInfo.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillInfo.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillInfo.CooltimeSec": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillInfo.CastingType": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillInfo.MontagePath": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillInfo.StartEffect": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillInfo.Effect_0": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillInfo.Effect_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillInfo.Effect_2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillInfo.Effect_3": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillInfo.Effect_4": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillInfo.FinishEffect": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillInfo.ExtraAssetPath": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BuffInfo.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BuffInfo.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BuffInfo.IsDebuff": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BuffInfo.MontagePath": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BuffInfo.Effect": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BuffInfo.IntervalEffect": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillSet.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillSet.Desc": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillSet.Skill_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillSet.Skill_2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillSet.Skill_3": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillSet.Skill_4": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkinInfo.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkinInfo.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkinInfo.Desc": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkinInfo.ReqCharacterType": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkinInfo.Path": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkinInfo.CollectionStatType": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkinInfo.CollectionStatValue": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "StatInfo.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "StatInfo.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "StatInfo.Desc": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "StatInfo.MinValue": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "StatInfo.MaxValue": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "StatInfo.IsRatio": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BaseStat.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BaseStat.ATK_Base": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BaseStat.MATK_Base": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BaseStat.CritRate_Base": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BaseStat.CritDam_Base": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BaseStat.MaxHP_Base": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BaseStat.DEF_Base": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BaseStat.MDEF_Base": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BaseStat.HpRecovery_Base": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BaseStat.AtkSpeed_Base": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BaseStat.AtkRange_Base": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BaseStat.MoveSpeed_Base": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BaseStat.Accuracy_Base": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BaseStat.BreakGage_Base": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BaseStat.BreakDamage_Base": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BaseStat.BreakRecovery_Base": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BaseStat.Evasion_Base": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BaseStat.Block_Base": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "UIWidgetPath.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "UIWidgetPath.Path": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "UIWidgetPath.ZOrder": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "UIWidgetPath.Focusable": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "ItemInfo.TableType": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "EquipmentInfo.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "EquipmentInfo.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "EquipmentInfo.Desc": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "EquipmentInfo.StatOptionType_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "EquipmentInfo.StatOptionValue_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "EquipmentInfo.StatOptionType_2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "EquipmentInfo.StatOptionValue_2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "EquipmentInfo.SkillOption_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "EquipmentInfo.SkillOption_2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "ConsumableInfo.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "ConsumableInfo.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "ConsumableInfo.ConsumableType": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "ConsumableInfo.LinkedSkill": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "ConsumableInfo.LinkedRewardIDs": {
+      "IsArray": true,
+      "IsAllowEmpty": true
+    },
+    "CurrencyInfo.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CurrencyInfo.CurrencyType": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CurrencyInfo.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CurrencyInfo.Desc": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CurrencyInfo.RegenInterval": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CurrencyInfo.RegenAmount": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CurrencyInfo.RegenMax": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "EquipmentInfo.EquipmentType": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "ItemInfo.SellPrice": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "ItemInfo.MaterialType": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "ItemInfo.Source": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Consumable.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Consumable.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Consumable.ConsumableType": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Consumable.LinkedSkill": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Consumable.LinkedRewardIDs": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Equipment.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Equipment.EquipmentType": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Equipment.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Equipment.Desc": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Equipment.StatOptionType_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Equipment.StatOptionValue_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Equipment.StatOptionType_2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Equipment.StatOptionValue_2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Equipment.SkillOption_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Equipment.SkillOption_2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Material.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Material.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Material.MaterialType": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Material.Source": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillInfo.ScanType": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillInfo.ScanParam1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillInfo.ScanParam2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Monster.Skin": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillInfo.CastingParam": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillInfo.MotionName": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillInfo.MotionEffectTime": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillInfo.IsOnHitTrigger": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillEffect.DamageType": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillInfo.SkillVFX": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillEffect.EffectVFX": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BuffInfo.RootVFX": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillInfo.SkillSFX": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillEffect.EffectSFX": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BuffInfo.RootSFX": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillInfo.SkillVFXAnchor": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillEffect.EffectVFXAnchor": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BuffInfo.VFX": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BuffInfo.VFXAnchor": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BuffInfo.SFX": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillInfo.IsBasicAttack": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillInfo.CameraShake": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BaseStat.KnockBack_Base": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BaseStat.KnockBackResist_Base": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.BaseAttackSkill": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.PassiveSkill": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.SpecialSkill_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.SpecialSkill_2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Monster.AIType": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.BaseSkillSet": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Monster.BaseAttackSkill": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Monster.Skill_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Monster.Skill_2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Monster.Skill_3": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Monster.Skill_4": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BaseStat.BaseAttackSkill": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BaseStat.Skill_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BaseStat.Skill_2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BaseStat.Skill_3": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BaseStat.Skill_4": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BaseStat.SpecialSkill_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BaseStat.SpecialSkill_2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillSet.BaseAttackSkill": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillSet.SpecialSkill_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillSet.SpecialSkill_2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Monster.BaseSkillSet": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillInfo.MotionNames": {
+      "IsArray": true,
+      "IsAllowEmpty": true
+    },
+    "MonsterPhase.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterPhase.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterPhase.PhaseCount": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterPhase.Phase1_Hp": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterPhase.Phase1_SkillSet": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterPhase.Phase1_to_2_TransitionSkill": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterPhase.Phase2_Hp": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterPhase.Phase2_SkillSet": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterPhase.Phase2_to_3_TransitionSkill": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterPhase.Phase3_Hp": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterPhase.Phase3_SkillSet": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterPhase.Phase3_to_4_TransitionSkill": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterPhase.Phase4_Hp": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterPhase.Phase4_SkillSet": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CurrencyInfo.Regenable": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CurrencyInfo.NavigationLink": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CurrencyInfo.Icon": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MapInfo.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MapInfo.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MapInfo.Desc": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MapInfo.Type": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MapInfo.MapPrefab": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MapInfo.BGM": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MapInfo.SpawnCount": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MapInfo.SpawnInfo_01": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MapInfo.SpawnInfo_02": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MapInfo.SpawnInfo_03": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MapInfo.SpawnInfo_04": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MapInfo.SpawnInfo_05": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MapInfo.ClearRewardID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawnInfo.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawnInfo.Spawn_01_MonsterID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawnInfo.Spawn_01_Count": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawnInfo.Spawn_02_MonsterID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawnInfo.Spawn_02_Count": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawnInfo.Spawn_03_MonsterID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawnInfo.Spawn_03_Count": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawnInfo.Spawn_04_MonsterID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawnInfo.Spawn_04_Count": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawnInfo.Spawn_05_MonsterID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawnInfo.Spawn_05_Count": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MapInfo.BattleType": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawnInfo.MonsterID_01": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawnInfo.Count_01": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawnInfo.Interval_01": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawnInfo.MonsterID_02": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawnInfo.Count_02": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawnInfo.Interval_02": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawnInfo.MonsterID_03": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawnInfo.Count_03": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawnInfo.Interval_03": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawnInfo.MonsterCount_01": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawnInfo.IntervalCount_01": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawnInfo.IntervalTime_01": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawnInfo.MonsterCount_02": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawnInfo.IntervalCount_02": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawnInfo.IntervalTime_02": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawnInfo.MonsterCount_03": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawnInfo.IntervalCount_03": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawnInfo.IntervalTime_03": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillInfo.StaminaCost": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BaseStat.MaxStamina_Base": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BaseStat.StaminaRegen_Base": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "BaseStat.StaminaSteal_Base": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.CharacterType": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Equipment.Icon": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Equipment.Grade": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Equipment.BindCharacter": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Equipment.StatOptionType_3": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Equipment.StatOptionValue_3": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Equipment.EnchantInfo": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Enchant.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Enchant.MaxEnchantLv": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Enchant.CostType": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Enchant.CostValue": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Enchant.CostLvModify": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Enchant.Probability": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Enchant.ProbabilityLvModify": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Enchant.StepStatOptionType_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Enchant.StatOptionValue_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Enchant.UnlockLv": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Enchant.UnlockSkill": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Craft.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Craft.Result_EquipmentID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Craft.CurrencyType_01": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Craft.CurrencyCost_01": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Craft.CurrencyType_02": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Craft.CurrencyCost_02": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Craft.Material_01_ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Craft.Material_01_Count": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Craft.Material_02_ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Craft.Material_02_Count": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Craft.Material_03_ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Craft.Material_03_Count": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Enchant.StepStatOptionValue_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Enchant.StepStatOptionType_2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Enchant.StepStatOptionValue_2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.LevelupStatID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.Class1_ReqLv": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.Class1_SkillSet": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.Class2_ReqLv": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.Class2_SkillSet": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "LevelupStat.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "LevelupStat.StatID_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "LevelupStat.StatValue_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "LevelupStat.StatID_2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "LevelupStat.StatValue_2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "LevelupStat.StatID_3": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "LevelupStat.StatValue_3": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "LevelupStat.StatID_4": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "LevelupStat.StatValue_4": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "LevelupStat.StatID_5": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "LevelupStat.StatValue_5": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MapInfo.ClearRewardIDs": {
+      "IsArray": true,
+      "IsAllowEmpty": true
+    },
+    "Material.Desc": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Material.Navigation": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Reward.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Reward.Desc": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Reward.Icon": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Reward.RewardType": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Reward.SourceIDs": {
+      "IsArray": true,
+      "IsAllowEmpty": true
+    },
+    "LevelExp.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "LevelExp.TotalExperience": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "GachaInfo.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "GachaInfo.GachaType": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "GachaInfo.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "GachaInfo.Desc": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "GachaInfo.Icon": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "GachaInfo.CurrencyType": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "GachaInfo.CurrencyCost": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Gacha_Equipment.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Gacha_Equipment.GachaID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Gacha_Equipment.Grade": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Gacha_Equipment.Weight": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.UnlockConditionID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.UnlockState": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.CurrencyType_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.CurrencyCost_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.CurrencyType_2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.CurrencyCost_2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "UnlockCondition.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "UnlockCondition.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "UnlockCondition.UnlockState": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "UnlockCondition.CurrencyType_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "UnlockCondition.CurrencyCost_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "UnlockCondition.CurrencyType_2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "UnlockCondition.CurrencyCost_2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.Icon": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.Grade": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.TraitGroup_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.TraitGroup_2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.TraitGroup_3": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.TraitGroup_4": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Character.TraitGroup_5": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "LevelupCost.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "LevelupCost.MaterialID_01": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "LevelupCost.MaterialValue_01": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "LevelupCost.MaterialID_02": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "LevelupCost.MaterialValue_02": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "LevelupCost.CurrencyType_01": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "LevelupCost.CurrencyValue_01": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "LevelupCost.CurrencyType_02": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "LevelupCost.CurrencyValue_02": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CharacterTrait.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CharacterTrait.ReqLv": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CharacterTrait.SkillID_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CharacterTrait.SkillID_2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CharacterTrait.SkillID_3": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "StatInfo.Icon": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillInfo.Desc": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillInfo.Icon": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Material.Icon": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CharacterTrait.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CharacterTrait.Desc": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CharacterTrait.SkillID_4": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CharacterTrait.SkillID_5": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Equipment.TraitSlotIndex": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Equipment.TraitSlotValue": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CharacterTrait.Icon": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillCard.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillCard.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillCard.Desc": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillCard.Icon": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillCard.GroupGrade": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillCard.Skill_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillCard.Skill_2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillCard.Skill_3": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillCard.Skill_4": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillCard.Skill_5": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillCard.UltimateSkill": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillCardUpgrade.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillCardUpgrade.SourceGrade": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillCardUpgrade.TargetGrade": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillCardUpgrade.RequiredCount": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CharacterTrait.SkillGroupID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillGroup.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillGroup.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillGroup.Desc": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillGroup.SkillID_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillGroup.SkillID_2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillGroup.SkillID_3": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillGroup.SkillID_4": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillGroup.SkillID_5": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CharacterTrait.LevelStepDesc": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Dungeon.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Dungeon.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Dungeon.Desc": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Dungeon.TotalStageCount": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Dungeon.StageGroupID_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Dungeon.StageGroupID_2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Dungeon.StageGroupID_3": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Dungeon.StageGroupID_4": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Dungeon.StageGroupID_5": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Dungeon.ExtraStageGroupID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "StageGroup.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "StageGroup.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "StageGroup.StageID_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "StageGroup.StageID_2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "StageGroup.StageID_3": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "StageGroup.StageID_4": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "StageGroup.StageID_5": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Stage.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Stage.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Stage.Desc": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Stage.ModeType": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Stage.ClearValue": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Stage.LimitTime": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Stage.MapID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Stage.MapObjectIDs": {
+      "IsArray": true,
+      "IsAllowEmpty": true
+    },
+    "Stage.MonsterSpawnGroupIDs": {
+      "IsArray": true,
+      "IsAllowEmpty": true
+    },
+    "Stage.DropObjectGroupID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Stage.StageRewardIDs": {
+      "IsArray": true,
+      "IsAllowEmpty": true
+    },
+    "MapData.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MapData.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MapData.MapPrefab": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MapData.BGM": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawn.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawn.GroupID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawn.MonsterID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawn.SpawnCount": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawn.SpawnPoint": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawn.SpawnDelay": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DropObject.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DropObject.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DropObject.Desc": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DropObject.GroupID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DropObject.DropType": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DropObject.MonsterType": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DropObject.DropChance": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DropObject.MinCount": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DropObject.MaxCount": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "StageReward.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "StageReward.MonsterType": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DropObject.DropObjectType": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Dungeon.RecommandedLvText": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Dungeon.Icon": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawn.SpawnAllCount": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawn.SpawnStepCount": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "MonsterSpawn.SpawnStepDelay": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DropObject.Path": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CurrencyInfo.ClientOnly": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CardSkill.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CardSkill.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CardSkill.Desc": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CardSkill.Icon": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CardSkill.CardGrade": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CardSkill.Skill_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CardSkill.BuyPrice_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CardSkill.Skill_2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CardSkill.BuyPrice_2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CardSkill.Skill_3": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CardSkill.BuyPrice_3": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CardSkill.Skill_4": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CardSkill.BuyPrice_4": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CardSkill.Skill_5": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CardSkill.BuyPrice_5": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CardSkill.UltimateSkill": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CardSkill.BuyPrice_Ultimate": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillCardEnchant.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillCardEnchant.SourceGrade": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillCardEnchant.TargetLevel": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "SkillCardEnchant.RequiredCount": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CardSkillEnchant.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CardSkillEnchant.SourceGrade": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CardSkillEnchant.TargetLevel": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CardSkillEnchant.RequiredCount": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CardSkillEnchant.MaxShopLevel": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CardSkill.UnlockStage": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "CardSkill.UnlockClearDungeonID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "AuraInfo.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "AuraInfo.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "AuraInfo.Desc": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "AuraInfo.Icon": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "AuraInfo.AttachedVFV": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "AuraInfo.SkillAnchor": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "AuraInfo.Effect_1": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "AuraInfo.Effect1_Interval": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "AuraInfo.Effect_2": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "AuraInfo.Effect2_Interval": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "AuraInfo.Effect_3": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "AuraInfo.Effect3_Interval": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "AuraInfo.Effect_4": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "AuraInfo.Effect4_Interval": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DungeonReward.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DungeonReward.DungeonID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DungeonReward.StageRound": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DungeonReward.StageRewardIDs": {
+      "IsArray": true,
+      "IsAllowEmpty": true
+    },
+    "RewardItem.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "RewardItem.Name": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "RewardItem.Desc": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "RewardItem.Icon": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "RewardItem.RewardType": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "RewardItem.RewardSourceID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Reward_Eqiupment.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Reward_Eqiupment.EquipmentSourceID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Reward_Eqiupment.Grade": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Reward_Eqiupment.Weight": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Reward_Material.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Reward_Material.MaterialSourceID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Reward_Material.MaterialType": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Reward_Material.MaterialGrade": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Reward_Material.Weight": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Reward_CardSkill.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Reward_CardSkill.CardSkillSourceID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Reward_CardSkill.CardGrade": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Reward_CardSkill.Weight": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Reward_Currency.ID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Reward_Currency.CurrencySourceID": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Reward_Currency.CurrencyType": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Reward_Currency.MinCount": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Reward_Currency.MaxCount": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "DungeonReward.StageRollRewardIDs": {
+      "IsArray": true,
+      "IsAllowEmpty": true
+    },
+    "DungeonReward.StageFixRewardIDs": {
+      "IsArray": true,
+      "IsAllowEmpty": true
+    },
+    "Material.MaterialGrade": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Dungeon.ClearExp": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    },
+    "Dungeon.ExtraClearExp": {
+      "IsArray": false,
+      "IsAllowEmpty": true
+    }
+  }
+}
